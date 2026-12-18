@@ -1,7 +1,21 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=fastify-method-override">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # @hexlet/fastify-method-override
 
-Форк [corsicanec82/fastify-method-override](https://github.com/corsicanec82/fastify-method-override),
-который не обновлялся с 2023 года и не работает с Fastify 5: плагин объявлен как
+[![CI](https://github.com/hexlet-components/fastify-method-override/actions/workflows/nodeci.yml/badge.svg)](https://github.com/hexlet-components/fastify-method-override/actions/workflows/nodeci.yml)
+
+</div>
+
+Команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=fastify-method-override) поддерживает учебный форк проекта [corsicanec82/fastify-method-override](https://github.com/corsicanec82/fastify-method-override).
+
+Исходный плагин не обновлялся с 2023 года и не работает с Fastify 5: плагин объявлен как
 `async (fastify, opts, next)` и при этом зовёт `next()`, а Fastify 5 такое
 отвергает — «plugin being registered mixes async and callback styles».
 
@@ -38,7 +52,7 @@
 менеджер тянет репозиторий и берёт `src/index.js` как есть. Конкретный коммит
 фиксирует lock-файл потребителя.
 
-[![github action status](https://github.com/hexlet-components/fastify-method-override/actions/workflows/nodeci.yml/badge.svg)](https://github.com/hexlet-components/fastify-method-override/actions)
+
 
 Plugin for [Fastify](http://fastify.io/), which allows use HTTP verbs, such as DELETE, PATCH, HEAD, PUT, OPTIONS in case the client doesn't support them. Supports Fastify `5.x`.
 
